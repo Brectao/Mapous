@@ -1,5 +1,5 @@
 ---
-layout: ../../layouts/Layout.astro
+layout: ../../layouts/PostLayout.astro
 title: "O Primeiro Passo: Acolher Quem Somos Hoje"
 date: "01 de Janeiro de 2027"
 description: "Antes de transformar qualquer hábito, precisamos aprender a olhar para nossas fragilidades sem culpa."
