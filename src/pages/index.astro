@@ -1,5 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import home from '../data/home.json';
+
 const posts = await Astro.glob('./reflexoes/*.md');
 const recentes = posts.slice(0, 3);
 ---
@@ -8,11 +10,9 @@ const recentes = posts.slice(0, 3);
   <!-- Banner Principal -->
   <section class="hero">
     <div class="container hero-content">
-      <span class="badge">Autoconhecimento & Renovação</span>
-      <h1>O caminho da transformação começa dentro de você</h1>
-      <p>
-        O <strong>Mapous</strong> é um espaço dedicado à prática da reforma íntima, ao equilíbrio emocional e ao cultivo diário de virtudes para uma vida mais leve e consciente.
-      </p>
+      <span class="badge">{home.badge}</span>
+      <h1>{home.heroTitle}</h1>
+      <p>{home.heroSubtitle}</p>
       <div class="hero-actions">
         <a href="/reflexoes" class="btn-primary">Ler Reflexões</a>
         <a href="#sobre" class="btn-secondary">Conhecer o Projeto</a>
@@ -24,19 +24,13 @@ const recentes = posts.slice(0, 3);
   <section id="sobre" class="section">
     <div class="container about-grid">
       <div>
-        <h2>O que é Reforma Íntima?</h2>
-        <p>
-          É o processo contínuo e voluntário de olhar para si mesmo com honestidade e compaixão, identificando hábitos, pensamentos e emoções que precisam ser renovados.
-        </p>
-        <p>
-          Não se trata de buscar uma perfeição imediata, mas de dar um passo consciente todos os dias em direção à serenidade, ao perdão e à responsabilidade sobre nossas próprias escolhas.
-        </p>
+        <h2>{home.aboutTitle}</h2>
+        <p>{home.aboutParagraph1}</p>
+        <p>{home.aboutParagraph2}</p>
       </div>
       <div class="about-card">
-        <h3>O Simbolismo Mapous</h3>
-        <p>
-          Nossa identidade une o <strong>azul da serenidade e da clareza mental</strong> ao <strong>verde da renovação e da esperança</strong>, representando o encontro entre o autoconhecimento e a ação transformadora no dia a dia.
-        </p>
+        <h3>{home.symbolTitle}</h3>
+        <p>{home.symbolText}</p>
       </div>
     </div>
   </section>
@@ -45,25 +39,25 @@ const recentes = posts.slice(0, 3);
   <section id="pilares" class="section bg-soft">
     <div class="container">
       <div class="section-header">
-        <h2>Pilares da Jornada</h2>
-        <p>Quatro práticas fundamentais para sustentar a mudança interior.</p>
+        <h2>{home.pillarsTitle}</h2>
+        <p>{home.pillarsSubtitle}</p>
       </div>
       <div class="cards-grid">
         <div class="card border-blue">
-          <h3>1. Auto-observação</h3>
-          <p>Perceber nossas reações, gatilhos emocionais e padrões de pensamento sem julgamento severo.</p>
+          <h3>{home.pillar1Title}</h3>
+          <p>{home.pillar1Text}</p>
         </div>
         <div class="card border-green">
-          <h3>2. Vigilância</h3>
-          <p>Escolher com consciência o que alimentamos na mente, nas palavras e nas atitudes cotidianas.</p>
+          <h3>{home.pillar2Title}</h3>
+          <p>{home.pillar2Text}</p>
         </div>
         <div class="card border-blue">
-          <h3>3. Perdão e Empatia</h3>
-          <p>Liberar mágoas do passado e compreender as limitações próprias e as do próximo.</p>
+          <h3>{home.pillar3Title}</h3>
+          <p>{home.pillar3Text}</p>
         </div>
         <div class="card border-green">
-          <h3>4. Constância</h3>
-          <p>Valorizar os pequenos recomeços diários, entendendo que a evolução é construída passo a passo.</p>
+          <h3>{home.pillar4Title}</h3>
+          <p>{home.pillar4Text}</p>
         </div>
       </div>
     </div>
