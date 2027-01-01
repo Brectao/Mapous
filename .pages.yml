@@ -3,6 +3,66 @@ media:
   output: /
 
 content:
+  - name: home
+    label: Página Inicial
+    type: file
+    path: src/data/home.json
+    fields:
+      - name: badge
+        label: Etiqueta Superior
+        type: string
+      - name: heroTitle
+        label: Título Principal (Banner)
+        type: string
+      - name: heroSubtitle
+        label: Subtítulo (Banner)
+        type: text
+      - name: aboutTitle
+        label: Título - O que é Reforma Íntima
+        type: string
+      - name: aboutParagraph1
+        label: Parágrafo 1 - O que é Reforma Íntima
+        type: text
+      - name: aboutParagraph2
+        label: Parágrafo 2 - O que é Reforma Íntima
+        type: text
+      - name: symbolTitle
+        label: Título - Simbolismo Mapous
+        type: string
+      - name: symbolText
+        label: Texto - Simbolismo Mapous
+        type: text
+      - name: pillarsTitle
+        label: Título da Seção Pilares
+        type: string
+      - name: pillarsSubtitle
+        label: Subtítulo da Seção Pilares
+        type: string
+      - name: pillar1Title
+        label: Pilar 1 - Título
+        type: string
+      - name: pillar1Text
+        label: Pilar 1 - Descrição
+        type: text
+      - name: pillar2Title
+        label: Pilar 2 - Título
+        type: string
+      - name: pillar2Text
+        label: Pilar 2 - Descrição
+        type: text
+      - name: pillar3Title
+        label: Pilar 3 - Título
+        type: string
+      - name: pillar3Text
+        label: Pilar 3 - Descrição
+        type: text
+      - name: pillar4Title
+        label: Pilar 4 - Título
+        type: string
+      - name: pillar4Text
+        label: Pilar 4 - Descrição
+        type: text
+
   - name: reflexoes
     label: Reflexões (Blog)
     type: collection
@@ -12,7 +72,7 @@ content:
         label: Layout
         type: string
         hidden: true
-        default: ../../layouts/Layout.astro
+        default: ../../layouts/PostLayout.astro
       - name: title
         label: Título da Reflexão
         type: string
