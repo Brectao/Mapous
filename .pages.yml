@@ -1,0 +1,30 @@
+media:
+  input: public
+  output: /
+
+content:
+  - name: reflexoes
+    label: Reflexões (Blog)
+    type: collection
+    path: src/pages/reflexoes
+    fields:
+      - name: layout
+        label: Layout
+        type: string
+        hidden: true
+        default: ../../layouts/Layout.astro
+      - name: title
+        label: Título da Reflexão
+        type: string
+        required: true
+      - name: date
+        label: Data
+        type: string
+        required: true
+      - name: description
+        label: Resumo curto
+        type: string
+        required: true
+      - name: body
+        label: Texto da Reflexão
+        type: rich-text
