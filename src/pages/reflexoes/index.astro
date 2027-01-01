@@ -1,0 +1,79 @@
+---
+import Layout from '../../layouts/Layout.astro';
+const posts = await Astro.glob('./*.md');
+---
+
+<Layout title="Reflexões">
+  <section class="blog-header">
+    <div class="container">
+      <h1>Blog de Reflexões</h1>
+      <p>Estudos, pensamentos e práticas diárias para apoiar a sua reforma íntima.</p>
+    </div>
+  </section>
+
+  <section class="container blog-list">
+    {posts.map((post) => (
+      <article class="blog-item">
+        <span class="date">{post.frontmatter.date}</span>
+        <h2><a href={post.url}>{post.frontmatter.title}</a></h2>
+        <p>{post.frontmatter.description}</p>
+        <a href={post.url} class="btn-read">Ler texto completo →</a>
+      </article>
+    ))}
+  </section>
+</Layout>
+
+<style>
+  .blog-header {
+    background: var(--fundo-suave);
+    padding: 64px 0;
+    text-align: center;
+    border-bottom: 1px solid var(--borda);
+  }
+
+  .blog-header h1 {
+    color: var(--azul);
+    font-size: 2.5rem;
+    margin-bottom: 12px;
+  }
+
+  .blog-header p {
+    color: var(--texto-suave);
+    font-size: 1.1rem;
+  }
+
+  .blog-list {
+    max-width: 800px;
+    margin: 48px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .blog-item {
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--borda);
+  }
+
+  .date {
+    font-size: 0.875rem;
+    color: var(--verde);
+    font-weight: 600;
+  }
+
+  .blog-item h2 {
+    color: var(--azul);
+    margin: 8px 0 12px;
+    font-size: 1.6rem;
+  }
+
+  .blog-item p {
+    color: var(--texto-suave);
+    margin-bottom: 16px;
+  }
+
+  .btn-read {
+    color: var(--verde);
+    font-weight: 600;
+  }
+</style>
